@@ -144,7 +144,7 @@ $(document).ready(function () {
                             for (var s = 1; s <= 5; s++) stars += s <= r.rating ? '★' : '☆';
                             reviewAction = '<br><span style="color: green; font-size: 12px;">✓ Reviewed ' + stars + '</span>';
                         } else {
-                            reviewAction = '<br><a href="review.html?product_id=' + item.product_id + '" style="font-size: 12px;">Write Review</a>';
+                            reviewAction = '<br><a href="review.html?product_id=' + item.product_id + '" style="font-size: 12px; color: #0d6efd; font-weight: 700; text-decoration: underline;">Write Review</a>';
                         }
                     }
 
